@@ -1,4 +1,5 @@
 name: AbleSci Auto Sign
+# Keepalive: 2026-12-18 upstream daitcl/ablesciSign unchanged (36e886cea2)
 
 on:
   workflow_dispatch:
